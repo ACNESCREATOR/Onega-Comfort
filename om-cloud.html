@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ONEGA MUEBLES CLOUD | Gestión y Cotizaciones</title>
+  <title>ONEGA COMFORT CLOUD | Gestión y Cotizaciones</title>
 
   <!-- Google Fonts: Montserrat & Roboto -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -16,7 +16,7 @@
 
   <style>
     /* ==========================================================================
-       1. VARIABLES DE DISEÑO & RESET GLOBAL — ONEGA MUEBLES CLOUD
+       1. VARIABLES DE DISEÑO & RESET GLOBAL — ONEGA COMFORT CLOUD
        ========================================================================== */
     :root {
       --accent-orange: #ff6600;
@@ -1411,7 +1411,7 @@
 <body>
 
   <!-- ==========================================================================
-       BARRA SUPERIOR DE NAVEGACIÓN — ONEGA MUEBLES CLOUD
+       BARRA SUPERIOR DE NAVEGACIÓN — ONEGA COMFORT CLOUD
        ========================================================================== -->
   <header class="cloud-navbar">
     <div class="cloud-navbar-inner">
@@ -1428,7 +1428,7 @@
         </div>
         <div class="brand-titles">
           <h1>
-            ONEGA MUEBLES <span class="accent">CLOUD</span>
+            ONEGA COMFORT <span class="accent">CLOUD</span>
             <span class="wood-tag">Contract</span>
             <span id="firebaseSyncPill" class="sync-pill">
               <span class="sync-dot"></span>
@@ -1439,7 +1439,7 @@
       </div>
 
       <!-- 4 Pestañas Principales con Contadores Dinámicos -->
-      <nav class="cloud-tabs" aria-label="Módulos de Onega Muebles Cloud">
+      <nav class="cloud-tabs" aria-label="Módulos de Onega Comfort Cloud">
         <button type="button" class="cloud-tab-btn active" data-view="generador">
           <span>🧾 Generador de Cotizaciones</span>
         </button>
@@ -1479,7 +1479,7 @@
 
           <!-- Banner indicador cuando se edita un presupuesto guardado -->
           <div id="editingBanner" class="editing-banner">
-            <span>✏️ Editando: <strong id="editingFolioLabel">#ONG-100</strong></span>
+            <span>✏️ Editando: <strong id="editingFolioLabel">#OC-100</strong></span>
             <button type="button" id="cancelEditModeBtn">Nuevo</button>
           </div>
 
@@ -1495,7 +1495,7 @@
           </div>
 
           <div class="form-group">
-            <label for="input-folio">Folio (Ej. #ONG-102)</label>
+            <label for="input-folio">Folio (Ej. #OC-102)</label>
             <input type="text" id="input-folio" class="form-control" placeholder="Se genera automático" />
           </div>
 
@@ -1577,7 +1577,7 @@
           <div class="preview-scale-wrapper" id="previewScaleWrapper">
             <div id="documento-imagen">
 
-              <!-- CABECERA CORPORATIVA ONEGA MUEBLES -->
+              <!-- CABECERA CORPORATIVA ONEGA COMFORT -->
               <div class="doc-header">
                 <div class="doc-header-left">
                   <svg class="doc-logo-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -1588,13 +1588,13 @@
                     <line x1="26" y1="41.5" x2="38" y2="41.5" stroke="#c89b68" stroke-width="3" stroke-linecap="round" />
                   </svg>
                   <div class="doc-empresa-info">
-                    <h3>ONEGA MUEBLES</h3>
+                    <h3>ONEGA COMFORT</h3>
                     <p>Carpintería &amp; Tapicería Contract a la Medida</p>
                   </div>
                 </div>
                 <div class="doc-header-right">
                   <h2>COTIZACIÓN</h2>
-                  <p>Folio: <span id="out-folio">#ONG-100</span></p>
+                  <p>Folio: <span id="out-folio">#OC-100</span></p>
                 </div>
               </div>
 
@@ -1668,10 +1668,10 @@
                 <!-- PIE DE PÁGINA CORPORATIVO -->
                 <div class="doc-footer-container">
                   <div>
-                    <p style="margin: 0;"><strong>ONEGA MUEBLES · Atención telefónica y WhatsApp</strong></p>
+                    <p style="margin: 0;"><strong>ONEGA COMFORT · Atención telefónica y WhatsApp</strong></p>
                     <p style="margin: 3px 0 0 0; color: #555555;">Presupuestos válidos por 15 días naturales. Precios en MXN.</p>
                   </div>
-                  <div class="firma-generator"><span>ONEGA MUEBLES CLOUD</span></div>
+                  <div class="firma-generator"><span>ONEGA COMFORT CLOUD</span></div>
                 </div>
 
               </div>
@@ -1689,7 +1689,7 @@
       <div class="section-header-bar">
         <div>
           <h2>Solicitudes <span>Web</span></h2>
-          <p>Prospectos recibidos en tiempo real desde el formulario de contacto de la página principal de Onega Muebles.</p>
+          <p>Prospectos recibidos en tiempo real desde el formulario de contacto de la página principal de Onega Comfort.</p>
         </div>
       </div>
 
@@ -1722,7 +1722,7 @@
       <div class="section-header-bar">
         <div>
           <h2>Cotizaciones <span>Activas</span></h2>
-          <p>Presupuestos vigentes guardados en Onega Muebles Cloud listos para seguimiento o edición.</p>
+          <p>Presupuestos vigentes guardados en Onega Comfort Cloud listos para seguimiento o edición.</p>
         </div>
       </div>
 
@@ -1792,7 +1792,7 @@
   </main>
 
   <footer class="app-footer">
-    ONEGA MUEBLES CLOUD • <span>Pro. ACNES Digital</span>
+    ONEGA COMFORT CLOUD • <span>Pro. ACNES Digital</span>
   </footer>
 
   <!-- ==========================================================================
@@ -1921,7 +1921,6 @@
       return 0;
     }
 
-    // Normalizadores compatibles con el formulario web y cualquier estructura previa
     function getSolicitudNombre(item) {
       return item.nombre || item.nombreCompleto || "Prospecto Web";
     }
@@ -2020,7 +2019,7 @@
     }
 
     // ==========================================================================
-    // 4. NAVEGACIÓN ENTRE LAS 4 PESTAÑAS DE ONEGA MUEBLES CLOUD
+    // 4. NAVEGACIÓN ENTRE LAS 4 PESTAÑAS DE ONEGA COMFORT CLOUD
     // ==========================================================================
     const tabBtns = document.querySelectorAll(".cloud-tab-btn");
     const viewSections = document.querySelectorAll(".view-section");
@@ -2067,7 +2066,7 @@
     // 6. GENERADOR DE COTIZACIONES: BLOQUES, CÁLCULOS E IMÁGENES
     // ==========================================================================
     function generarNuevoFolio() {
-      const folioAleatorio = "#ONG-" + Math.floor(Math.random() * 900 + 100);
+      const folioAleatorio = "#OC-" + Math.floor(Math.random() * 900 + 100);
       document.getElementById("input-folio").value = folioAleatorio;
       document.getElementById("out-folio").innerText = folioAleatorio;
     }
@@ -2077,7 +2076,7 @@
       const banner = document.getElementById("editingBanner");
       const saveBtn = document.getElementById("btnGuardarCloud");
       if (budgetId) {
-        document.getElementById("editingFolioLabel").textContent = folioStr || "#ONG-100";
+        document.getElementById("editingFolioLabel").textContent = folioStr || "#OC-100";
         banner.classList.add("visible");
         saveBtn.innerHTML = `<span>💾 Actualizar en Activas (Cloud)</span>`;
       } else {
@@ -2232,7 +2231,7 @@
     }
 
     function actualizarVista() {
-      const folio = document.getElementById("input-folio").value.trim() || "#ONG-100";
+      const folio = document.getElementById("input-folio").value.trim() || "#OC-100";
       const cliente = document.getElementById("input-cliente").value.trim() || "Nombre del Cliente";
       const empresa = document.getElementById("input-empresa").value.trim();
       const telefono = document.getElementById("input-telefono").value.trim();
@@ -2506,7 +2505,7 @@
         return;
       }
 
-      const folio = document.getElementById("input-folio").value.trim() || "#ONG-100";
+      const folio = document.getElementById("input-folio").value.trim() || "#OC-100";
       const cliente = document.getElementById("input-cliente").value.trim();
       const empresa = document.getElementById("input-empresa").value.trim();
       const telefono = document.getElementById("input-telefono").value.trim();
@@ -2530,6 +2529,7 @@
 
         const rawPayload = {
           folio,
+          marca: "Onega Comfort",
           cliente: cliente || empresa,
           empresa,
           telefono,
@@ -2579,9 +2579,9 @@
       const original = document.getElementById("documento-imagen");
       const btn = document.getElementById("btnGenerarPdf");
       let filenameInput = document.getElementById("input-filename").value.trim();
-      const folioClean = (document.getElementById("input-folio").value.trim() || "ONG").replace(/[^a-zA-Z0-9_-]/g, "");
+      const folioClean = (document.getElementById("input-folio").value.trim() || "OC").replace(/[^a-zA-Z0-9_-]/g, "");
       if (filenameInput === "") {
-        filenameInput = `Cotizacion_Onega_${folioClean}`;
+        filenameInput = `Cotizacion_Onega_Comfort_${folioClean}`;
       }
 
       btn.innerHTML = "⏳ Renderizando PDF...";
@@ -2741,7 +2741,7 @@
       if (!digits) return null;
       const fullNum = digits.length === 10 ? `52${digits}` : digits;
       const msg = encodeURIComponent(
-        `Hola ${clientName || ""}, te saludamos de Onega Muebles respecto a tu solicitud de proyecto (${folio || ""}).`
+        `Hola ${clientName || ""}, te saludamos de Onega Comfort respecto a tu solicitud de proyecto (${folio || ""}).`
       );
       return `https://wa.me/${fullNum}?text=${msg}`;
     }
@@ -2764,7 +2764,7 @@
         grid.innerHTML = `
           <div class="empty-state-box">
             <h3>No se encontraron solicitudes web</h3>
-            <p>Los formularios enviados desde la página principal de Onega Muebles aparecerán aquí automáticamente en tiempo real.</p>
+            <p>Los formularios enviados desde la página principal de Onega Comfort aparecerán aquí automáticamente en tiempo real.</p>
           </div>
         `;
         return;
@@ -2936,11 +2936,11 @@
     // ==========================================================================
     function cargarPresupuestoEnGenerador(budget) {
       resetearFormularioSilencioso();
-      setEditingMode(budget.id, budget.folio || "#ONG-100");
+      setEditingMode(budget.id, budget.folio || "#OC-100");
       linkedSolicitudId = budget.solicitudOrigenId || null;
 
       document.getElementById("input-filename").value = budget.filename || "";
-      document.getElementById("input-folio").value = budget.folio || "#ONG-100";
+      document.getElementById("input-folio").value = budget.folio || "#OC-100";
       document.getElementById("input-cliente").value = budget.cliente || "";
       document.getElementById("input-empresa").value = budget.empresa || "";
       document.getElementById("input-telefono").value = budget.telefono || "";
@@ -2988,7 +2988,7 @@
           <div>
             <div class="cloud-card-top">
               <div>
-                <span class="folio-tag">${escapeHtml(budget.folio || "#ONG-100")}</span>
+                <span class="folio-tag">${escapeHtml(budget.folio || "#OC-100")}</span>
                 <span class="date-tag">${escapeHtml(formatDateDisplay(budget))}</span>
               </div>
               <span class="furniture-badge">${partidas.length} partida(s)</span>
@@ -3074,7 +3074,7 @@
           const folio = btn.dataset.deleteFolio || "seleccionada";
           const confirmed = await openConfirmModal({
             title: "Eliminar Cotización",
-            message: `¿Estás seguro de eliminar permanentemente la cotización ${folio} de Onega Muebles Cloud? Esta acción no se puede deshacer.`,
+            message: `¿Estás seguro de eliminar permanentemente la cotización ${folio} de Onega Comfort Cloud? Esta acción no se puede deshacer.`,
             confirmText: "Eliminar Definitivamente",
             isDanger: true
           });
